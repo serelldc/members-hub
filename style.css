@@ -80,7 +80,12 @@ svg{display:block}
 .msg.warn{background:rgba(232,163,61,.09);border-color:rgba(232,163,61,.3);color:var(--warn)}
 
 /* ─── TOPBAR ─── */
-.topbar{position:sticky;top:0;z-index:50;background:rgba(10,10,12,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+/* The bar stays dark in both themes, so it always uses the dark theme's colors. */
+.topbar{
+  --card:#141517; --card2:#1a1b1e; --line:rgba(255,255,255,.22); --line-hi:rgba(255,255,255,.45);
+  --txt:#f2f3f5; --muted:#c6c9d0; --accent:#5b90f5; --gold:#e0bb66;
+  color:var(--txt);
+  position:sticky;top:0;z-index:50;background:rgba(10,10,12,.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 .topbar-in{max-width:1180px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:14px}
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--txt)}
 .logo img{height:42px;width:auto;display:block}
@@ -291,9 +296,11 @@ footer .flogo{height:32px;width:auto;opacity:.65;margin-bottom:10px}
   .hero h2{font-size:20px}
   .who .name{display:none}
   main{padding:20px 15px 60px}
-  .topbar-in{padding:11px 15px}
+  .topbar-in{padding:11px 12px;gap:8px}
+  .topbar .btn{white-space:nowrap;padding:7px 10px}
+  .topbar .who,.topbar #navName,.topbar .logo-tag{display:none}
   .row2{grid-template-columns:1fr}
-  .logo img{height:38px}
+  .logo img{height:34px}
   .brand-mark img{height:76px}
   .hero-avatar{width:44px;height:44px;font-size:17px}
 }
