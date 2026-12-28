@@ -47,8 +47,8 @@ window.CFG = {
 
   /* ── 3. GCASH PAYMENT DETAILS ─────────────────────────────────── */
   gcash: {
-    name:   "JUAN D.",           // pangalan sa GCash account mo
-    number: "0917 123 4567",     // GCash number mo
+    name:   "RELL SE",           // pangalan sa GCash account mo
+    number: "09225160230",     // GCash number mo
     qrImage: ""                  // opsyonal: URL ng GCash QR code image
   },
 
